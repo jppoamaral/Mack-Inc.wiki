@@ -2,6 +2,11 @@
  
 > We are a company!
 
-![one piece](giphy.com/gifs/TOEIAnimationUK-one-piece-zoro-sanji-UTek0q3N8osh8agH4Y)
+![one piece](https://media2.giphy.com/media/SJXzadwbexJEAZ9S1B/200.webp?cid=ecf05e47zqgclik50ivfayj12iy6m4a5ambtcr4hfzij4u80&rid=200.webp&ct=g)
 
-(giphy.com/gifs/simpsons-homer-bushes-3ohs7KViF6rA4aan5u)
+![homer](giphy.com/gifs/simpsons-homer-bushes-3ohs7KViF6rA4aan5u)
+
+![one piece 1](https://media2.giphy.com/media/116n6kcHaFbw3e/200.webp?cid=ecf05e47zqgclik50ivfayj12iy6m4a5ambtcr4hfzij4u80&rid=200.webp&ct=g)
+
+![one piece 2](https://media4.giphy.com/media/UTek0q3N8osh8agH4Y/200w.webp?cid=ecf05e47zqgclik50ivfayj12iy6m4a5ambtcr4hfzij4u80&rid=200w.webp&ct=g)
+<img src="https://media4.giphy.com/media/UTek0q3N8osh8agH4Y/200w.webp?cid=ecf05e47zqgclik50ivfayj12iy6m4a5ambtcr4hfzij4u80&rid=200w.webp&ct=g" width="100" height="100" />
