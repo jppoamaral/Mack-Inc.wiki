@@ -10,4 +10,4 @@
 
 <img src="https://media4.giphy.com/media/UTek0q3N8osh8agH4Y/200w.webp?cid=ecf05e47zqgclik50ivfayj12iy6m4a5ambtcr4hfzij4u80&rid=200w.webp&ct=g" width="100" height="100" />
 
-![homer](https://media2.giphy.com/media/jd6TVgsph6w7e/giphy.gif?cid=ecf05e476bezivkxr6tc6w9xgiwjx42o93nufqa0qjhwf8rj&rid=giphy.gif&ct=g)
+![homer](https://media0.giphy.com/media/naiatn5LxTOsU/200w.webp?cid=ecf05e4750g7dsb8d2psykb23hvg09u79qgvjks52svymbls&rid=200w.webp&ct=g)
