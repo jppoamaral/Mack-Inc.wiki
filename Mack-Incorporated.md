@@ -11,3 +11,4 @@
 
 * Graduating at Mackenzie in Computer Science
 
+studando | vagabundiando
