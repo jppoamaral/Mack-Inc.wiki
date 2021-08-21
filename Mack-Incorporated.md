@@ -12,6 +12,5 @@
 
 #Thiago De Oliveira Aguirre
 
-*Studying Computer Science at Mackenzie
-*
-*
+* Studying Computer Science at Mackenzie
+
