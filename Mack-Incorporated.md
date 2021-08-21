@@ -1,4 +1,4 @@
-# ## # Welcome to the Mack-Inc. wiki!
+#### Welcome to the Mack-Inc. wiki!
  
 > We are a company!``
 
