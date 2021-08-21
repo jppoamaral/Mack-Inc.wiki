@@ -9,4 +9,5 @@
 ###  Thiago De Oliveira Aguirre
 ![midoriya](https://media0.giphy.com/media/naiatn5LxTOsU/200w.webp?cid=ecf05e4750g7dsb8d2psykb23hvg09u79qgvjks52svymbls&rid=200w.webp&ct=g)
 
+###  description
 * Graduating at Mackenzie in Computer Science
