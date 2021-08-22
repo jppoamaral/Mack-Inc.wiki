@@ -4,4 +4,4 @@
 ####  description about Thiago
 * Graduating at Mackenzie in Computer Science
 * Knowledge in the area of ​​python and java script programming
-*
+* I like to watch sports championships and practice physical activities
