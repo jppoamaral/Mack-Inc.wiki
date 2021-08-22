@@ -13,3 +13,4 @@
 #### About:
 * Undergradaute at Mackenzie Presbyterian University in Computer Science
 * Intern at Tria Software
+* Love programming and learning new things
