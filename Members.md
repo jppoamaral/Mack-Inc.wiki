@@ -5,7 +5,7 @@
 * Graduating at Mackenzie in Computer Science 🧑‍🎓 
 * Programming skills: ​Python and JavaScript 🖥️ 👨🏾‍💻 
 * Sports and exercise enthusiast 🏃🏾‍♂️ 🥇 
-* love RPG 🐲 
+* Love RPG 🐲 
 
 ***
 ## João Pedro de Paula Oliveira do Amaral
