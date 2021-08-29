@@ -22,8 +22,10 @@ One of our Borders would undoubtedly be how to acquire people's trust, as we wou
 * Sales Department
 * Department of Customization
 * Technology Department
-* 
+ 
 
+# Fluxogram
+https://cdn.discordapp.com/attachments/881641920080801813/881641982332657664/unknown.png
 
 
 
