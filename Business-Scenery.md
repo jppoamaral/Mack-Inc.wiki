@@ -18,7 +18,11 @@ One of our Borders would undoubtedly be how to acquire people's trust, as we wou
 
 
 # _List of Business Activities_
-
+* Cliente
+* Sales Department
+* Department of Customization
+* Technology Department
+* 
 
 
 
