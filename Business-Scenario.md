@@ -9,10 +9,10 @@ O sistema que estamos utilizando é um sistema autodidata, que utiliza um técni
 Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, já que teríamos que consolidar a confiança em nossos produtos e qualidade. Como contatar empresas de transporte confiáveis que seja bom negócio para ambas as partes. Sendo um fator regional que implica na distribuição de nossos produtos.  
 Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
 
-### Análise de SWOT
+## Análise de SWOT
  Strong(positivo)      | Weak(fracos)      | Opportunities (oportunidades)     | threats(ameaças)
  ---------             | ------            | ------                            |------ 
- Tecnologia atualizada | Equipe pequena    |  Uma marca inovadora              | Empresas concorrêntes
+ Tecnologia atualizada | Equipe pequena    |  Uma marca inovadora              | Empresas concorrentes
  Preços Competitivos   | Mercado De Nincho |  Investimento na tecnologia       | terceirização 
  Defesa do consumidor  | terceirização     |  Parceria com marcas              | pirataria do nosso Software
  Qualidade dos Produtos| alta demanda      |  Patrocínios com empresas         | Impostos
