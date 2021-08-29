@@ -8,13 +8,13 @@ Our system is maneged by our Technology Department. The Department of Customizat
 
 One of our Borders would undoubtedly be how to acquire people's trust, as we would have to consolidate their trust in our products and quality. How to find reliable shipping companies that offer a good service. Finding qualified workers to be part of our Department of Customization. And we will use SWOT analysis to help us have a deepers understanding of our borders.
 
-# _Análise de SWOT_
- Strong(positivo)      | Weak(fracos)      | Opportunities (oportunidades)     | threats(ameaças)
+# _SWOT Analysis_
+ Strengths    | Weaknesses      | Opportunities    | Threats
  ---------             | ------            | ------                            |------ 
- Tecnologia atualizada | Equipe pequena    |  Uma marca inovadora              | Empresas concorrentes
- Preços Competitivos   | Mercado De Nincho |  Investimento na tecnologia       | perda de mercadoria
- Defesa do consumidor  | terceirização     |  Parceria com marcas              | pirataria do nosso Software
- Qualidade dos Produtos| alta demanda      |  Patrocínios com empresas         | Impostos
+ Advanced Technologies | Small Team    |  Uma marca inovadora              | Consolidated Companies
+ Competitive Prices   | Low Stock |  Investimento na tecnologia       | perda de mercadoria
+ Best Customer Service  | Outsourcing  |  Parceria com marcas              | pirataria do nosso Software
+ High Quality Products| High Demand     |  Patrocínios com empresas         | Impostos
 
 
 # _Lista das atividades de negócio_
