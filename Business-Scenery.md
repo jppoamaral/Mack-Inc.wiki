@@ -13,7 +13,7 @@ One of our Borders would undoubtedly be how to acquire people's trust, as we wou
  ---------              | ------       | ------                      |------ 
  Advanced Technologies  | Small Team   |  Growing Market             | Consolidated Companies
  Competitive Prices     | Low Stock    |  Technological Innovations  | Products Theft
- Best Customer Service  | Outsourcing  |  Sponsoring Brands          | pirataria do nosso Software
+ Best Customer Service  | Outsourcing  |  Sponsoring Brands          | 
  High Quality Products  | High Demand  |  Big Investors              | High Taxes
 
 
