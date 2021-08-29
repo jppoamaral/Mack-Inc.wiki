@@ -1,4 +1,4 @@
-### Scenery(cenário)
+# Scenery(cenário)
 
 Nosso cenário é baseado em um sistema de serviço para vender produtos e customizá-los. Mas, com a atribuição de um novo sistema de  trabalho diferente das outras lojas. Sendo o diferencial o amplo lucro de nossas vendas, a qualidade de nossos produtos e um rápido crescimento financeiro. Já pensando em vista do amplo mercado competitivo, temos nosso sistema como atrativo diferencial para as novas oportunidades.
 
@@ -9,7 +9,7 @@ O sistema que estamos utilizando é um sistema autodidata, que utiliza um técni
 Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, já que teríamos que consolidar a confiança em nossos produtos e qualidade. Como contatar empresas de transporte confiáveis que seja bom negócio para ambas as partes. Sendo um fator regional que implica na distribuição de nossos produtos.  
 Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
 
-## Análise de SWOT
+# Análise de SWOT
  Strong(positivo)      | Weak(fracos)      | Opportunities (oportunidades)     | threats(ameaças)
  ---------             | ------            | ------                            |------ 
  Tecnologia atualizada | Equipe pequena    |  Uma marca inovadora              | Empresas concorrentes
