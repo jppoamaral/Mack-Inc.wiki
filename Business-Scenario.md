@@ -10,3 +10,9 @@ Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, j�
 Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
 
 ### Análise de SWOT
+ Strong(positivo)| Opportunities (oportunidades)| Weak(fracos) | threats(ameaças)
+ ---------       | ------                       | ------       |------ 
+ Exemplo 1       | R$ 10                        |              |
+ Exemplo 2       | R$ 8                         |              |
+ Exemplo 3       | R$ 7                         |              |
+ Exemplo 4       | R$ 8                         |              |
