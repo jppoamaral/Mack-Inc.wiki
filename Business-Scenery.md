@@ -26,6 +26,6 @@ One of our Borders would undoubtedly be how to acquire people's trust, as we wou
 
 # Fluxogram
 ![fluxograma](https://cdn.discordapp.com/attachments/784118540584222720/881657371817025626/unknown.png) 
-
+[Link of original fluxogram](https://cdn.discordapp.com/attachments/784118540584222720/881657371817025626/unknown.png)
 
  
