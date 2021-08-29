@@ -14,7 +14,7 @@ Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, j�
  Strong(positivo)      | Weak(fracos)      | Opportunities (oportunidades)     | threats(ameaças)
  ---------             | ------            | ------                            |------ 
  Tecnologia atualizada | Equipe pequena    |  Uma marca inovadora              | Empresas concorrentes
- Preços Competitivos   | Mercado De Nincho |  Investimento na tecnologia       | terceirização 
+ Preços Competitivos   | Mercado De Nincho |  Investimento na tecnologia       | perda de mercadoria
  Defesa do consumidor  | terceirização     |  Parceria com marcas              | pirataria do nosso Software
  Qualidade dos Produtos| alta demanda      |  Patrocínios com empresas         | Impostos
 
