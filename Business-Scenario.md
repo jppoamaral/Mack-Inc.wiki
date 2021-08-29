@@ -2,10 +2,7 @@
 
 Our scenery is inspired in a electronics retail store, where some products can be customized. The difference about our services is the high quality of our products and the lowest prices in the market, and the best customer service in the market.
 
-Nosso cenário é baseado em um sistema de serviço para vender produtos e customizá-los. Mas, com a atribuição de um novo sistema de  trabalho diferente das outras lojas. Sendo o diferencial o amplo lucro de nossas vendas, a qualidade de nossos produtos e um rápido crescimento financeiro. Já pensando em vista do amplo mercado competitivo, temos nosso sistema como atrativo diferencial para as novas oportunidades.
-
-O sistema que estamos utilizando é um sistema autodidata, que utiliza um técnico de Ti como auxiliar para o site. Já para as customizações dos produtos da loja, que são virtualmente possíveis fazemos online e os físicos mandados para uma loja,  que se localiza em São Paulo, aonde armazena nossos estoques de itens que estão sendo utilizamos para as customizações. Já os serviços de entrega, utilizamos um serviço terciário. 
-
+Our system is maneged by our Technology Department. The Department of Customization recieves all online and physical requests for customized products. Our physical store is located in São Paulo, where we have our stock of all items we sell and uso for customization. For deliverying our products, we use outsourced services.
 
 #  Borders
 
