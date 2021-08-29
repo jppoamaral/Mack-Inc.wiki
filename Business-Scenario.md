@@ -14,5 +14,5 @@ Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SW
  ---------             | ------            | ------                            |------ 
  Tecnologia atualizada | Equipe pequena    |  Uma marca inovadora              | Empresas concorrêntes
  Preços Competitivos   | Mercado De Nincho |  Investimento na tecnologia       | terceirização 
- Confiança na empresa  | terceirização     |  Parceria com marcas              | pirataria do nosso Software
- Qualidade dos Produtos| alta demanda      |  Patrocínios com empresas         | 
+ Defesa do consumidor  | terceirização     |  Parceria com marcas              | pirataria do nosso Software
+ Qualidade dos Produtos| alta demanda      |  Patrocínios com empresas         | Impostos
