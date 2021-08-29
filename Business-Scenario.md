@@ -4,7 +4,7 @@ Nosso cenário é baseado em um sistema de serviço para vender produtos e custo
 
 O sistema que estamos utilizando é um sistema autodidata, que utiliza um técnico de Ti como auxiliar para o site. Já para as customizações dos produtos da loja, que são virtualmente possíveis fazemos online e os físicos mandados para uma loja,  que se localiza em São Paulo, aonde armazena nossos estoques de itens que estão sendo utilizamos para as customizações. Já os serviços de entrega, utilizamos um serviço terciário. 
 
-### Borders(Fronteiras)
+######  Borders(Fronteiras)
 
 Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, já que teríamos que consolidar a confiança em nossos produtos e qualidade. Como contatar empresas de transporte confiáveis que seja bom negócio para ambas as partes. Sendo um fator regional que implica na distribuição de nossos produtos.  
 Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
