@@ -6,7 +6,7 @@ O sistema que estamos utilizando é um sistema autodidata, que utiliza um técni
 
 ## Borders(Fronteiras)
 
-Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, já que teríamos que consolidar a confiança em nossos produtos e qualidade.  
-Análise SWOT
+Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, já que teríamos que consolidar a confiança em nossos produtos e qualidade. Como contatar empresas de transporte confiáveis que seja bom negócio para ambas as partes. Sendo um fator regional que implica na distribuição dos produtos  
+Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
 
-## Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
+## Análise de SWOT
