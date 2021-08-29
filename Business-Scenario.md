@@ -15,3 +15,11 @@ Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, j�
  Preços Competitivos   | Mercado De Nincho |  Investimento na tecnologia       | terceirização 
  Defesa do consumidor  | terceirização     |  Parceria com marcas              | pirataria do nosso Software
  Qualidade dos Produtos| alta demanda      |  Patrocínios com empresas         | Impostos
+
+# List of business activities(Lista das atividades de negócio)
+
+
+
+
+
+ 
