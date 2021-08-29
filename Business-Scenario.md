@@ -10,9 +10,9 @@ Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, j�
 Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
 
 ### Análise de SWOT
- Strong(positivo)     | Weak(fracos)      | Opportunities (oportunidades)     | threats(ameaças)
- ---------            | ------            | ------                            |------ 
- Tecnologia atualizada| Equipe pequena    |                                   |
- Preços Competitivos  | Mercado De Nincho |                                   |
-                      | terceirização     |                                   |
-Qualidade dos Produtos| alta demanda      |                                   |
+ Strong(positivo)      | Weak(fracos)      | Opportunities (oportunidades)     | threats(ameaças)
+ ---------             | ------            | ------                            |------ 
+ Tecnologia atualizada | Equipe pequena    |  Uma marca inovadora              | Empresas concorrêntes
+ Preços Competitivos   | Mercado De Nincho |  Investimento na tecnologia       | terceirização 
+ Confiança na empresa  | terceirização     |  Parceria com marcas              | pirataria do nosso Software
+ Qualidade dos Produtos| alta demanda      |  Patrocínios com empresas         | 
