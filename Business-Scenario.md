@@ -7,10 +7,6 @@ O sistema que estamos utilizando é um sistema autodidata, que utiliza um técni
 ## Borders(Fronteiras)
 
 Uma das fronteiras sem dúvidas seria como adquirir a confiança das pessoas, já que teríamos que consolidar a confiança em nossos produtos e qualidade.  
+Análise SWOT
 
-Exemplo   | Valor do exemplo
---------- | ------
-Exemplo 1 | R$ 10
-Exemplo 2 | R$ 8
-Exemplo 3 | R$ 7
-Exemplo 4 | R$ 8   
+## Para ajudar nos entendimento de nossas fronteiras utilizaremos a análise  de SWOT
