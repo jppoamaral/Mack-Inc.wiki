@@ -17,7 +17,7 @@ One of our Borders would undoubtedly be how to acquire people's trust, as we wou
  High Quality Products  | High Demand  |  Big Investors              | High Taxes
 
 
-# _Lista das atividades de negócio_
+# _List of Business Activities_
 
 
 
