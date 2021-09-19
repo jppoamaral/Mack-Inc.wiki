@@ -19,9 +19,9 @@ Uma das nossas Fronteiras seria, sem dúvida, como conquistar a confiança das p
 
 # _List of Business Activities_
 * Cliente
-* Sales Department
-* Department of Customization
-* Technology Department
+* Departamento de vendas
+* Departamento de Personalização
+* Departamento de Tecnologia
  
 
 # Fluxogram
