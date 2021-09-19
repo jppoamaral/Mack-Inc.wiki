@@ -7,15 +7,14 @@ Nosso sistema é gerenciado pelo nosso Departamento de Tecnologia. O Departament
 ![diagrama de caso de uso](https://cdn.discordapp.com/attachments/784118540584222720/889257150281580544/Untitled_Diagram.png)
 
 [Link para o diagrama original](https://cdn.discordapp.com/attachments/784118540584222720/889257150281580544/Untitled_Diagram.png)
-
-# Atores
-
-* Cliente
-* Departamento de Vendas
-* Sistema
-* Departamento de Customização
-* Serviço de entrega
-
-# Hierarquia de processos
-
 # Dicionário de dados
+## Atores
+
+* **Cliente:** Faz, paga e recebe o Pedido;
+* **Departamento de Vendas:** Resgista o Pedido no Sistema e recebe o pagamento;
+* **Sistema:** Analisa o pedido, Confere o estoque e Manda uma solicitação para o Departamento de Customização;
+* **Departamento de Customização:** Realiza a customização do pedido e retorna o produto para o Departamento de Vendas;
+* **Serviço de entrega:** Recebe o produto e envia para o Cliente.
+
+## Hierarquia de processos
+
