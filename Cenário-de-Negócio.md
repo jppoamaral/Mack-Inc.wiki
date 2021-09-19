@@ -28,6 +28,6 @@ Uma das nossas Fronteiras seria, sem dúvida, como conquistar a confiança das p
 
 # Fluxograma
 ![fluxograma](https://cdn.discordapp.com/attachments/784118540584222720/881657371817025626/unknown.png) 
-[Link of original fluxogram](https://cdn.discordapp.com/attachments/784118540584222720/881657371817025626/unknown.png)
+[Link do floxograma original](https://cdn.discordapp.com/attachments/784118540584222720/881657371817025626/unknown.png)
 
  
