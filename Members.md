@@ -9,7 +9,7 @@
 * Love RPG 🐲 
 
 ***
-## João Pedro de Paula Oliveira do Amaral
+##  [João Pedro Amaral](https://github.com/jppoamaral)
 <img src="https://media2.giphy.com/media/DSxKEQoQix9hC/200.webp?cid=ecf05e47kz84u2s0xbw0gz23vf0b9qp3ccd1nh6dltn2wj27&rid=200.webp&ct=g" width="338" height="230"/>
 
 >  About:
