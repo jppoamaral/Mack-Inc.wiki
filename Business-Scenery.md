@@ -1,8 +1,8 @@
 # _Scenery_
 
-Our scenery is inspired in a electronics retail store, where some products can be customized. The difference about our services is the high quality of our products and the lowest prices in the market, and the best customer service in the market.
+Nosso cenário é inspirado em uma loja de varejo de eletrônicos, onde alguns produtos podem ser customizados. O diferencial de nossos serviços é a alta qualidade de nossos produtos e os menores preços do mercado, além do melhor atendimento ao cliente do mercado.
 
-Our system is maneged by our Technology Department. The Department of Customization recieves all online and physical requests for customized products. Our physical store is located in São Paulo, where we have our stock of all items we sell and uso for customization. For deliverying our products, we use outsourced services.
+Nosso sistema é gerenciado pelo nosso Departamento de Tecnologia. O Departamento de Customização atende todas as solicitações online e físicas de produtos customizados. Nossa loja física está localizada em São Paulo, onde temos nosso estoque de todos os itens que vendemos e utilizamos para customização. Para entrega de nossos produtos, utilizamos serviços
 
 #  _Borders_
 
