@@ -18,6 +18,10 @@ Nosso sistema é gerenciado pelo nosso Departamento de Tecnologia. O Departament
 
 ## Hierarquia de processos
 
- Atores  | Atividades　
- ----    | -------
- Cliente | faz paga e recebe o pedido
+ Hierarquia | Atores
+ ----       | -------
+ 1°         | Cliente
+ 2°         | Departamento de vendas
+ 3°         | Sistema
+ 4°         | Departamento de customização
+ 5°         | Serviço de entrega
