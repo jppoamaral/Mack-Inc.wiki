@@ -6,4 +6,4 @@
 
 # Hierarquia de processos
 
-# Dicionário de usos 
+# Dicionário de dados
