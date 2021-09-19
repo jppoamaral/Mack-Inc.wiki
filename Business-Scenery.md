@@ -17,7 +17,7 @@ Uma das nossas Fronteiras seria, sem dúvida, como conquistar a confiança das p
  High Quality Products  | High Demand  |  Big Investors              | High Taxes
 
 
-# _List of Business Activities_
+# _Lista de Atividades Empresariais_
 * Cliente
 * Departamento de vendas
 * Departamento de Personalização
