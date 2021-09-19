@@ -6,7 +6,7 @@ Nosso sistema é gerenciado pelo nosso Departamento de Tecnologia. O Departament
 
 #  _Fronteiras_
 
-One of our Borders would undoubtedly be how to acquire people's trust, as we would have to consolidate their trust in our products and quality. How to find reliable shipping companies that offer a good service. Finding qualified workers to be part of our Department of Customization. And we will use SWOT analysis to help us have a deepers understanding of our borders.
+Uma das nossas Fronteiras seria, sem dúvida, como conquistar a confiança das pessoas, pois teríamos que consolidar a sua confiança nos nossos produtos e na qualidade. Como encontrar empresas de navegação confiáveis ​​que ofereçam um bom serviço. Encontrar trabalhadores qualificados para fazerem parte do nosso Departamento de Customização. E usaremos a análise SWOT para nos ajudar a ter uma compreensão mais profunda de nossas fronteiras.
 
 # _SWOT Analysis_
  Strengths              | Weaknesses   | Opportunities               | Threats
