@@ -1,6 +1,7 @@
-# Welcome to Mack Incorporated
+# Bem-Vindo(a) Mack Incorporated
 
 
+> Nossa missão é entregar os melhores produtos eletronicos customizados, que sirvam unicamente para cada cliente, para que os ajude a alcançar mais. 
 > Our mission is to deliver the best custom eletronic products, to fit every person and help them achieve more.
 
 We offer a variety of eletronic goods, some can be customed based on our client's needs.
