@@ -18,5 +18,5 @@ Nosso sistema é gerenciado pelo nosso Departamento de Tecnologia. O Departament
 
 ## Hierarquia de processos
 
-Atores |　おい
-
+Atores |　
+----
