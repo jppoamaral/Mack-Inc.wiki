@@ -9,12 +9,14 @@ Nosso sistema é gerenciado pelo nosso Departamento de Tecnologia. O Departament
 Uma das nossas Fronteiras seria, sem dúvida, como conquistar a confiança das pessoas, pois teríamos que consolidar a sua confiança nos nossos produtos e na qualidade. Como encontrar empresas de navegação confiáveis ​​que ofereçam um bom serviço. Encontrar trabalhadores qualificados para fazerem parte do nosso Departamento de Customização. E usaremos a análise SWOT para nos ajudar a ter uma compreensão mais profunda de nossas fronteiras.
 
 # _Análise SWOT_
- Strengths              | Weaknesses   | Opportunities               | Threats
- ---------              | ------       | ------                      |------ 
- Advanced Technologies  | Small Team   |  Growing Market             | Consolidated Companies
- Competitive Prices     | Low Stock    |  Technological Innovations  | Products Theft
- Best Customer Service  | Outsourcing  |  Sponsoring Brands          | Low Infrastructure
- High Quality Products  | High Demand  |  Big Investors              | High Taxes
+ Forças                                       | Fraquezas	| Oportunidades              | Ameaças
+ ---------                                    | ------          | ------                     |------ 
+ Avanços tecnológicos                         | Equipe pequena  |  Mercado em Crescimento    | Empresas Consolidadas
+ Preços competitivos                          | Baixo estoque   |  Inovações Tecnológicas    | Roubo de produtos
+ Melhor Atendimento ao Cliente                | Terceirização   |  Marcas Patrocinadoras     | Baixa infraestrutura
+ Produtos de alta qualidade                   | Alta demanda    |  Grandes investidores      | Impostos altos
+	
+	
 
 
 # _Lista de Atividades Empresariais_
@@ -24,7 +26,7 @@ Uma das nossas Fronteiras seria, sem dúvida, como conquistar a confiança das p
 * Departamento de Tecnologia
  
 
-# Fluxogram
+# Fluxograma
 ![fluxograma](https://cdn.discordapp.com/attachments/784118540584222720/881657371817025626/unknown.png) 
 [Link of original fluxogram](https://cdn.discordapp.com/attachments/784118540584222720/881657371817025626/unknown.png)
 
