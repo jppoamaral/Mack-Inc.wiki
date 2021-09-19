@@ -3,6 +3,7 @@
 [Link para o diagrama original](https://cdn.discordapp.com/attachments/784118540584222720/889257150281580544/Untitled_Diagram.png)
 
 # Atores
+*
 
 # Hierarquia de processos
 
