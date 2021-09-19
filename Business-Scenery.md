@@ -8,7 +8,7 @@ Nosso sistema é gerenciado pelo nosso Departamento de Tecnologia. O Departament
 
 Uma das nossas Fronteiras seria, sem dúvida, como conquistar a confiança das pessoas, pois teríamos que consolidar a sua confiança nos nossos produtos e na qualidade. Como encontrar empresas de navegação confiáveis ​​que ofereçam um bom serviço. Encontrar trabalhadores qualificados para fazerem parte do nosso Departamento de Customização. E usaremos a análise SWOT para nos ajudar a ter uma compreensão mais profunda de nossas fronteiras.
 
-# _SWOT Analysis_
+# _Análise SWOT_
  Strengths              | Weaknesses   | Opportunities               | Threats
  ---------              | ------       | ------                      |------ 
  Advanced Technologies  | Small Team   |  Growing Market             | Consolidated Companies
