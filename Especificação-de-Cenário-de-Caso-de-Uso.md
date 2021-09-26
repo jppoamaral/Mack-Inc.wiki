@@ -3,9 +3,10 @@
 * Nome: Thiago de Oliveira Aguirre
 *  Tia: 32089589
 1. Ator: Funcionário
-1.
+1. Descrição:
+1. Pré-condição 
+1. Pós-condição  
 
-1.
 
 
 
