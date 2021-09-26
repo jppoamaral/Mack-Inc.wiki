@@ -52,8 +52,13 @@
 ## Cliente que Realiza um Pedido
 * Nome: João Pedro de Paula Oliveira do Amaral 
 * Tia: 32049390
+
  Ator | Cliente
+:------- | :-------
  Descrição | .
  Pré-condição | .
  Pós-condição | .
  
+## Fluxo principal
+
+## Fluxo alternativo
