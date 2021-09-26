@@ -83,8 +83,5 @@ Ator | Site da Loja
  .  | 4.Manda mensagem que não tem no estoque
  . | retorna o dinheiro
 
-* Fluxo alternativo passo 3
-
- Ator | Site da Loja
- :--- | :----
- 1.A|2.A 
+# Rascunho do Fluxo
+[Rascunho do fluxo](https://cdn.discordapp.com/attachments/784118540584222720/891756790134489138/Jao_proj.drawio.png)
