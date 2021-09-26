@@ -1,4 +1,5 @@
 # Caso de Uso
+
 ## Gerenciamento de Vendas
 * Nome: Thiago de Oliveira Aguirre
 *  Tia: 32089589
@@ -39,7 +40,8 @@
  :------- | :-------
  .  | 6.Não manda para customização 
  7.Pega e manda para transportadora | .
-### Rascunho do Fluxo
+## Rascunho do Fluxo
+
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
 
@@ -50,3 +52,8 @@
 ## Cliente que Realiza um Pedido
 * Nome: João Pedro de Paula Oliveira do Amaral 
 * Tia: 32049390
+ Ator | Cliente
+ Descrição | .
+ Pré-condição | .
+ Pós-condição | .
+ 
