@@ -14,7 +14,7 @@
  Funções do Ator | Funções do Sitema 
  :--------: | :-----:
  adadad | aaaaa
- adaad | adadada
+ adaadaaaaaaaaaaaaa | adadada
 
 
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
