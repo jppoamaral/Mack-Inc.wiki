@@ -39,7 +39,7 @@
  :------- | :-------
  .  | 6.Não manda para customização 
  7.Pega e manda para transportadora | .
-
+### Rascunho do Fluxo
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
 
