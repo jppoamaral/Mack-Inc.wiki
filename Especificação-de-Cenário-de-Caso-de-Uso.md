@@ -68,9 +68,12 @@ Ator | Site da Loja
  :--- | :----
  1.clinte faz pedido |2.Verifica se tem estoque
  3.Paga produto | 4.Confirma compra
-  
+ . | 5.Site envia o pedido
+ 6.Recebe o produto |
+   
 
 ## Fluxo alternativo
+
 
  Ator | Sistema
  :--- | :----
