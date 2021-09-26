@@ -10,7 +10,7 @@
  
 1. Pós-condição: Pegar o produto e mandar para o serviço de entrega.
 
- Fluxo principal | 
+ Fluxo principal | .
  -------- | -----
  adadad | aaaaa
 
