@@ -21,6 +21,8 @@
  7.Pega o produto customizado | .
  8.Manda para transportadora | . 
 
+## Fluxo alternativo
+
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
 
