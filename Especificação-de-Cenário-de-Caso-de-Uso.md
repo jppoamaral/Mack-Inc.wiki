@@ -4,11 +4,11 @@
 >  Tia: 32089589
 1. Ator: Funcionário
 
-1. Descrição: Faz a relação da venda, do sistema e da entrega.
+1. Descrição: Faz a relação da venda, do sistema com a customização e da entrega.
 
-1. Pré-condição:
+1. Pré-condição: Receber o pedido do cliente e mandar para o sistema.
  
-1. Pós-condição: 
+1. Pós-condição: Todas as etapas
 
 
 
