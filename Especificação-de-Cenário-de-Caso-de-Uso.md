@@ -4,7 +4,7 @@
 *  Tia: 32089589
 1. Ator: Funcionário
 
-1. Descrição:
+1. Descrição: Faz a relação da venda, do sistema e da entrega.
 
 1. Pré-condição:
  
