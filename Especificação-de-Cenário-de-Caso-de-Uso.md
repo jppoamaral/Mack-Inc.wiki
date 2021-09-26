@@ -2,6 +2,9 @@
 ## Gerenciamento de Vendas
 * Nome: Thiago de Oliveira Aguirre
 *  Tia: 32089589
+1.
+1.
+1.
 
 
 
