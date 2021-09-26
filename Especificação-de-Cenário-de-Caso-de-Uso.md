@@ -8,7 +8,7 @@
 
 1. Pré-condição: Receber o pedido do cliente e mandar para o sistema.
  
-1. Pós-condição: Todas as etapas
+1. Pós-condição: Pegar o produto e mandar para o serviço de entrega.
 
 
 
