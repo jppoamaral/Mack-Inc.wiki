@@ -22,6 +22,12 @@
  8.Manda para transportadora | . 
 
 ## Fluxo alternativo
+* Fluxo alternativo passo 3
+ Funções do Ator | Funções do Sistema
+ :------- | :-------
+ .  | adad 
+
+* Fluxo alternativo passo 6
  Funções do Ator | Funções do Sistema
  :------- | :-------
  .  | adad 
