@@ -14,11 +14,12 @@
  Funções do Ator | Funções do Sistema 
  :--------: | :-----
  1.Recebe o pedido | 2.Registra no sistema as informações do pedido
-    | 3.Conferi se pagou.
-   | 4.Se pagou, manda mensagem. 
-   | 5.Pergunta sobre customização. 
-   | 6.Manda para a customização. 
- 7.Pega o produto customizado | 8. 
+  .  | 3.Conferi se pagou.
+   . | 4.Se pagou, manda mensagem. 
+   . | 5.Pergunta sobre customização. 
+   . | 6.Manda para a customização. 
+ 7.Pega o produto customizado | .
+ 8.Manda para transportadora | . 
 
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
