@@ -15,7 +15,10 @@
  :--------: | :-----:
  1.Recebe o pedido | 2.Registra no sistema as informações do pedido
  adaa| adadada
-
+  |
+  |
+  |
+  |
 
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
