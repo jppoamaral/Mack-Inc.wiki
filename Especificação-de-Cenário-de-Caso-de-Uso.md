@@ -13,7 +13,7 @@
 ## Fluxo principal
  Funções do Ator | Funções do Sitema 
  :--------: | :-----:
- 1. | aaaaa
+ 1.dada | aaaaa
  adaa| adadada
 
 
