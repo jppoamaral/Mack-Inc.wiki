@@ -4,8 +4,8 @@
 ## [Parte do João Pedro de Paula Oliveira do Amaral](https://github.com/jppoamaral/Mack-Inc/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#cliente-que-realiza-um-pedido)
 
 ## Gerenciamento de Vendas
-* Nome: Thiago de Oliveira Aguirre
-*  Tia: 32089589
+> Nome: Thiago de Oliveira Aguirre
+>  Tia: 32089589
 1. Ator: Funcionário
 
 1. Descrição: Faz a relação da venda, do sistema com a customização e da entrega.
