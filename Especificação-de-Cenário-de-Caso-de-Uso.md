@@ -31,13 +31,14 @@
  .  | 3.Confere se pagou 
  . | 4.Não pagou
  . | 5.Manda mensagem 
- 6.Retorna o dinheiro do cliente |
+ 6.Avisa para o cliente que não pagou |
 
 * Fluxo alternativo passo 6
 
  Funções do Ator | Funções do Sistema
  :------- | :-------
- .  | adad 
+ .  | 6.Não manda para customização 
+ 7.Pega e manda para transportadora | .
 
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
