@@ -1,6 +1,5 @@
 # Caso de Uso
 
-[thiago](https://github.com/jppoamaral/Mack-Inc/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#gerenciamento-de-vendas)
 
 ## Gerenciamento de Vendas
 * Nome: Thiago de Oliveira Aguirre
