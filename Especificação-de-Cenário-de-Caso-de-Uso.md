@@ -74,7 +74,17 @@ Ator | Site da Loja
 
 ## Fluxo alternativo
 
+* Fluxo alternativo passo 2
 
- Ator | Sistema
+ Ator | Site da Loja
+ :--- | :----
+ . | 2.verifica se tem no estoque
+ 3.paga | 3.Não tem no estoque
+ .  | 4.Manda mensagem que não tem no estoque
+ . | retorna o dinheiro
+
+* Fluxo alternativo passo 3
+
+ Ator | Site da Loja
  :--- | :----
  1.A|2.A 
