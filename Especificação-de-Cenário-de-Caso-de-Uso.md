@@ -22,6 +22,9 @@
  8.Manda para transportadora | . 
 
 ## Fluxo alternativo
+ Funções do Ator | Funções do Sistema
+ :------- | :-------
+ .  | adad 
 
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
