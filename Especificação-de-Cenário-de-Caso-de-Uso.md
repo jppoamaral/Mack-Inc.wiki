@@ -58,15 +58,17 @@
 
  Ator | Cliente
 :------- | :-------
- Descrição | .
- Pré-condição | .
- Pós-condição | .
+ Descrição | Faz o pedido, faz o pagamento e recebe o produto.
+ Pré-condição | Ter o cadastro no site e fazer o pagamento.
+ Pós-condição | Receber o produto
  
 ## Fluxo principal
  
-Ator | Sistema
+Ator | Site da Loja
  :--- | :----
- 1.A|2.A 
+ 1.clinte faz pedido |2.Verifica se tem estoque
+ 3.Paga produto | 4.Confirma compra
+  
 
 ## Fluxo alternativo
 
