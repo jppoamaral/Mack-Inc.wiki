@@ -12,7 +12,7 @@
 
 ## Fluxo principal
  Funções do Ator | Funções do Sitema 
- -------- | -----
+ -------- | :-----:
  adadad | aaaaa
 
 
