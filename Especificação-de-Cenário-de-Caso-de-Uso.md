@@ -25,11 +25,16 @@
 ## Fluxo alternativo
 
 * Fluxo alternativo passo 3
+
  Funções do Ator | Funções do Sistema
  :------- | :-------
  .  | 3.Confere se pagou 
+ . | 4.Não pagou
+ . | 5.Manda mensagem 
+ 6.Retorna o dinheiro do cliente |
 
 * Fluxo alternativo passo 6
+
  Funções do Ator | Funções do Sistema
  :------- | :-------
  .  | adad 
