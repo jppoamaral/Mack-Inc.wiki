@@ -8,5 +8,5 @@
 
 
 ## Cliente que Realiza um Pedido
-* Nome: Joao Pedro de Paula Oliveira do Amaral 
+* Nome: João Pedro de Paula Oliveira do Amaral 
 * Tia: 32049390
