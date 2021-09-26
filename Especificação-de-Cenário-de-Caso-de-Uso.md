@@ -1,5 +1,5 @@
 # Caso de Uso
-## Entrega do pedido
+## Gerenciamento de Vendas
 * Nome e tia de quem fez
 * Nome: Thiago de Oliveira Aguirre
 *  Tia: 32089589
