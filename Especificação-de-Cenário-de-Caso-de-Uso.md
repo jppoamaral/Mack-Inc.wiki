@@ -85,4 +85,5 @@ Ator | Site da Loja
 
 # Rascunho do Fluxo
 ![Rascunho do Fluxo](https://cdn.discordapp.com/attachments/784118540584222720/891756790134489138/Jao_proj.drawio.png)
+
 [Rascunho do fluxo](https://cdn.discordapp.com/attachments/784118540584222720/891756790134489138/Jao_proj.drawio.png)
