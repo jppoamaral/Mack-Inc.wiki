@@ -14,7 +14,7 @@
  Funções do Ator | Funções do Sistema 
  :--------: | :-----:
  1.Recebe o pedido | 2.Registra no sistema as informações do pedido
- | Conferi se pagou
+ 0.| 3.Conferi se pagou
   |
   |
   |
