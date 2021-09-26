@@ -63,5 +63,13 @@
  Pós-condição | .
  
 ## Fluxo principal
+ 
+Ator | Sistema
+ :--- | :----
+ 1.A|2.A 
 
 ## Fluxo alternativo
+
+ Ator | Sistema
+ :--- | :----
+ 1.A|2.A 
