@@ -11,9 +11,9 @@
 1. Pós-condição: Pegar o produto e mandar para o serviço de entrega.
 
 ## Fluxo principal
- Funções do Ator | Funções do Sitema 
+ Funções do Ator | Funções do Sistema 
  :--------: | :-----:
- 1.dada | aaaaa
+ 1.Recebe o pedido | 2.Registra no sistema as informações do pedido
  adaa| adadada
 
 
