@@ -1,7 +1,7 @@
 # Caso de Uso
 ## Gerenciamento de Vendas
-> Nome: Thiago de Oliveira Aguirre
->  Tia: 32089589
+* Nome: Thiago de Oliveira Aguirre
+*  Tia: 32089589
 1. Ator: Funcionário
 
 1. Descrição: Faz a relação da venda, do sistema com a customização e da entrega.
