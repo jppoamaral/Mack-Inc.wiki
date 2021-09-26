@@ -9,6 +9,12 @@
 1. Pré-condição: Receber o pedido do cliente e mandar para o sistema.
  
 1. Pós-condição: Pegar o produto e mandar para o serviço de entrega.
+
+ Fluxo principal|
+ -------- | -----
+
+
+
 ![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
 
 
