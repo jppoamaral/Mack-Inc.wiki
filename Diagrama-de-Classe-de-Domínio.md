@@ -6,8 +6,11 @@
 ## Dicionário de dados 
 
 * Cliente
+
 Atributos | Descrição
 :-------- | :-----
-Nome, CPF, e-mail | Aquele que faz o pedido e paga
+Nome|
+CPF|
+e-mail | Aquele que faz o pedido e paga
 
-* 
+
