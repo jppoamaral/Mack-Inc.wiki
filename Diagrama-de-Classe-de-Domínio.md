@@ -5,3 +5,6 @@
 
 ## Dicionário de dados 
 
+* Cliente
+Atributos: Nome, CPF e e-mail.
+Associações: 
