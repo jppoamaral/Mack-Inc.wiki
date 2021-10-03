@@ -5,12 +5,14 @@
 
 ## Dicionário de dados 
 
-* Cliente
-
-Atributos | Descrição
-:-------- | :-----
-Nome|
-CPF|
-e-mail | Aquele que faz o pedido e paga
+Classe | Atributos | Descrição
+:-------- | :----- | :------
+Cliente | CPF, Nome e e-mail| aquele que faz o pedido e paga.
+Pedido |ID do pedido e Data | Computa o pedido e a data.
+Departamento de Vendas | ID do produto | registro do produto.
+Customização | ID do produto e descrição da customização | Recebe o pedido do departamento de vendas e customiza o produto.
+Pagamento | CPF, Valor e Formas de pagamento | Método de pagamento do pedido
+Serviço de entrega | CNPJ | entrega o pedido.
+ 
 
 
