@@ -1,0 +1,1 @@
+![shablau](https://cdn.discordapp.com/attachments/696553897556181115/901955431650426880/unknown.png)
