@@ -1,4 +1,5 @@
 ## [Parte do Thiago Aguirre](https://github.com/jppoamaral/Mack-Inc/wiki/Prot%C3%B3tipos-de-telas-do-sistema#thiago-de-oliveira-aguirre)
+## [Parte do Joao Pedro Amaral](https://github.com/jppoamaral/Mack-Inc/wiki/Prot%C3%B3tipos-de-telas-do-sistema#joao-pedro-de-paula-oliveira-do-amaral)
 # Thiago De Oliveira Aguirre
 
 [Link do Figma](https://www.figma.com/file/XCABQAJe0XWX9hCj0YBDu0/Computer-Shop-(Community)?node-id=0%3A1)
@@ -24,6 +25,8 @@
 
 
 # Joao Pedro de Paula Oliveira do Amaral
+
+[Link do Figma](https://www.figma.com/file/XCABQAJe0XWX9hCj0YBDu0/Computer-Shop-(Community)?node-id=119%3A342)
 ## Caso de Uso: Realiza um pedido com customização
 
 ### Tela inicial
@@ -42,4 +45,4 @@
 ![Customizacao](https://cdn.discordapp.com/attachments/784118540584222720/902042424816316426/unknown.png)
 
 ### Tela de Checkout
-![Checkout](https://cdn.discordapp.com/attachments/784118540584222720/902042533075492954/unknown.png)
+![Checkout](https://cdn.discordapp.com/attachments/784118540584222720/902044325070917632/unknown.png)
