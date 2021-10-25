@@ -1,7 +1,7 @@
 ## [Parte do Thiago Aguirre](https://github.com/jppoamaral/Mack-Inc/wiki/Prot%C3%B3tipos-de-telas-do-sistema#thiago-de-oliveira-aguirre)
 ## Thiago De Oliveira Aguirre
 ### Link da figma
-![Link da Figma](https://www.figma.com/file/XCABQAJe0XWX9hCj0YBDu0/Computer-Shop-(Community)?node-id=0%3A1)
+[Figma](https://www.figma.com/file/XCABQAJe0XWX9hCj0YBDu0/Computer-Shop-(Community)?node-id=0%3A1)
 # Caso de uso: de realizar pagamento 
 # Tela inicial
 ![Tela inicial](https://cdn.discordapp.com/attachments/901989144065105920/901989159466569729/unknown.png)
