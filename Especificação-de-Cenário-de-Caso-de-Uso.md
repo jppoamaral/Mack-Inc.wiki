@@ -12,6 +12,7 @@
  R3     | Para efetuar alguma compra terá que efetuar o cadastro no site.
  R4     | O fornecedor envia a customização  que é feitas por terceiros. E depois eles enviam para as transportadoras.
 
+
 ## Realizar Pedido
 > Nome: Thiago de Oliveira Aguirre
 >  Tia: 32089589
@@ -32,7 +33,7 @@
  Atores        | Cliente
  Sumário | Permitir que o cliente realize pedidos no sistema 
  Complexidade | Alta
- Regras do Negócio | R1 e R3
+ Regras do Negócio | R1, R2 e R3
  Pré-Condição | ter uma conta cadastrada no sistema e uma forma de pagamento 
  Pós-Condição |  Compra do produto registrada no sistema
  Pontos de Inclusão | Não há
@@ -74,13 +75,20 @@
 ## Cliente que Realiza um Pedido
 * Nome: João Pedro de Paula Oliveira do Amaral 
 * Tia: 32049390
-
-  Ator    | Cliente
- :------- | :-------
- Descrição | Faz o pedido, faz o pagamento e recebe o produto.
- Pré-condição | Ter o cadastro no site e fazer o pagamento.
- Pós-condição | Receber o produto
  
+ | Identificador | UC002| 
+ :----: | :-------
+ Nome | Realizar pedido
+ Atores        | Cliente
+ Sumário |  Faz o pedido, faz o pagamento e recebe o produto.
+ Complexidade | Alta
+ Regras do Negócio | R1, R2, R3 e R4.
+ Pré-Condição | ter uma conta cadastrada no sistema e e querer uma customização
+ Pós-Condição |  Receber o produto
+ Pontos de Inclusão | Não há
+ Pontos de exclusão | Não há
+
+
 ## Fluxo principal
  
 Ator | Site da Loja
@@ -90,6 +98,7 @@ Ator | Site da Loja
  . | 5.Site envia o pedido
  6.Recebe o produto |
    
+
 
 ## Fluxo alternativo
 
