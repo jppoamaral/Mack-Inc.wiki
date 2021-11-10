@@ -13,7 +13,7 @@
  R4     | O fornecedor envia a customização  que é feitas por terceiros. E depois eles enviam para as transportadoras.
  R5     | Fornecedor contrata uma Transportadora.
 
-## Realizar Pagamento
+## Realizar Pedido
 > Nome: Thiago de Oliveira Aguirre
 >  Tia: 32089589
 
