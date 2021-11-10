@@ -11,25 +11,33 @@
  R2     | Pedidos com pagamento não validado, não serão aceitos ou em caso de falta no estoque serão cancelados. E o cliente será informado pelo e-mail cadastrado no sistema.
  R3     | Para efetuar alguma compra terá que efetuar o cadastro no site.
  R4     | O fornecedor envia a customização  que é feitas por terceiros. E depois eles enviam para as transportadoras.
- R5     | Fornecedor contrata uma Transportadora.
 
 ## Realizar Pedido
 > Nome: Thiago de Oliveira Aguirre
 >  Tia: 32089589
 
+
+### Histórico da Revisão
  Data       | Versão | Descrição                | Autor
  :--:       | :----: | :-------:                | :---:
  23/09/2021 |   1.0  | Especificação de Cenário | Thiago De oliveira Aguirre
-
-
-
-1. Ator: Funcionário
-
-1. Descrição: Faz a relação da venda, do sistema com a customização e da entrega.
-
-1. Pré-condição: Receber o pedido do cliente e mandar para o sistema.
  
-1. Pós-condição: Pegar o produto e mandar para o serviço de entrega.
+
+### Caso de Realizar pedido 
+> Visão do Cliente
+ 
+ | Identificador | UC001| 
+ :----: | :-------
+ Nome | Realizar pedido
+ Atores        | Cliente
+ Sumário | Permitir que o cliente realize pedidos no sistema 
+ Complexidade | Alta
+ Regras do Negócio | R1 e R3
+ Pré-Condição | ter uma conta cadastrada no sistema e uma forma de pagamento 
+ Pós-Condição |  Compra do produto registrada no sistema
+ Pontos de Inclusão | Não há
+ Pontos de exclusão | Não há
+
 
 ## Fluxo principal
 
