@@ -3,7 +3,7 @@
 
 ## [Parte do João Pedro de Paula Oliveira do Amaral](https://github.com/jppoamaral/Mack-Inc/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#cliente-que-realiza-um-pedido)
 
-## Gerenciamento de Vendas
+## Realizar Pagamento
 > Nome: Thiago de Oliveira Aguirre
 >  Tia: 32089589
 
