@@ -2,15 +2,16 @@
 ## [Parte do Thiago De Oliveira Aguirre ](https://github.com/jppoamaral/Mack-Inc/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#gerenciamento-de-vendas)
 
 ## [Parte do João Pedro de Paula Oliveira do Amaral](https://github.com/jppoamaral/Mack-Inc/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#cliente-que-realiza-um-pedido)
+
 ## Regras De Negócio
 
  Número | Regras de Negocio
- -------| --------
- R1     | Os produtos só serão enviados para transportadora mediante ao enfatuamento do pagamento feito pelo cliente e a validação feita pelo sistema.
- R2     | Pedidos com pagamento não aceito ou em caso de falta no estoque serão cancelados.  E o cliente será informado pelo e-mail cadastrado.
- R3     | .
- R4     | .
- R5     | .
+:------:| ----
+   R1   | Os produtos só serão enviados para as transportadoras mediante ao enfatuamento do pagamento feito pelo cliente e a validação feita pelo sistema.  
+ R2     | Pedidos com pagamento não validado, não serão aceitos ou em caso de falta no estoque serão cancelados. E o cliente será informado pelo e-mail cadastrado no sistema.
+ R3     | Para efetuar alguma compra terá que efetuar o cadastro no site.
+ R4     | O fornecedor envia a customização  que é feitas por terceiros. E depois enviam para as transportadoras.
+ R5     | 
 
 ## Realizar Pagamento
 > Nome: Thiago de Oliveira Aguirre
@@ -68,8 +69,8 @@
 * Nome: João Pedro de Paula Oliveira do Amaral 
 * Tia: 32049390
 
- Ator | Cliente
-:------- | :-------
+  Ator    | Cliente
+ :------- | :-------
  Descrição | Faz o pedido, faz o pagamento e recebe o produto.
  Pré-condição | Ter o cadastro no site e fazer o pagamento.
  Pós-condição | Receber o produto
