@@ -17,6 +17,10 @@
 > Nome: Thiago de Oliveira Aguirre
 >  Tia: 32089589
 
+ Data       | Versão | Descrição                | Autor
+ :--:       | :----: | :-------:                | :---:
+ 23/09/2021 |   1.0  | Especificação de Cenário | Thiago De oliveira Aguirre
+
 
 
 1. Ator: Funcionário
@@ -56,12 +60,6 @@
  :------- | :-------
  .  | 6.Não manda para customização 
  7.Pega e manda para transportadora | .
-## Rascunho do Fluxo
-
-![rascunho](https://cdn.discordapp.com/attachments/798602904713691178/891764407745540126/Thaigo_soft.drawio.png)
-
-
-
 
 
 
