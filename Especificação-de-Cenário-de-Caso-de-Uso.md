@@ -2,10 +2,21 @@
 ## [Parte do Thiago De Oliveira Aguirre ](https://github.com/jppoamaral/Mack-Inc/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#gerenciamento-de-vendas)
 
 ## [Parte do João Pedro de Paula Oliveira do Amaral](https://github.com/jppoamaral/Mack-Inc/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#cliente-que-realiza-um-pedido)
+## Regras De Negócio
+
+ Número | Regras de Negocio
+ -------| --------
+ R1     | Os produtos só serão enviados para transportadora mediante ao enfatuamento do pagamento feito pelo cliente e a validação feita pelo sistema.
+ R2     | Pedidos com pagamento não aceito ou em caso de falta no estoque serão cancelados.  E o cliente será informado pelo e-mail cadastrado.
+ R3     | .
+ R4     | .
+ R5     | .
 
 ## Realizar Pagamento
 > Nome: Thiago de Oliveira Aguirre
 >  Tia: 32089589
+
+
 
 1. Ator: Funcionário
 
