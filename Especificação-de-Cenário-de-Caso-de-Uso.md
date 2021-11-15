@@ -75,6 +75,12 @@
 ## Cliente que Realiza um Pedido
 * Nome: João Pedro de Paula Oliveira do Amaral 
 * Tia: 32049390
+
+
+### Histórico da Revisão
+ Data       | Versão | Descrição                | Autor
+ :--:       | :----: | :-------:                | :---:
+ 23/09/2021 |   1.0  | Especificação de Cenário | João Pedro de Paula Oliveira do Amaral 
  
  | Identificador | UC002| 
  :----: | :-------
