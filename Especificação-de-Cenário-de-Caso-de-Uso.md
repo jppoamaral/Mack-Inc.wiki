@@ -42,11 +42,11 @@
 
 ## Fluxo principal
 
- Funções do Ator | Funções do Sistema 
- :--------: | :-----
- 1.Cliente seleciona o produto que deseja comprar | 2.Registra no sistema as informações do pedido
-   .  | 3.Conferi se pagou.
-   . | 4.Se pagou, manda mensagem. 
+ | Funções do Ator | Funções do Sistema |
+ | :--------: | :----- |
+ | 1.Cliente seleciona o produto que deseja comprar | 2.Registra no sistema as informações do pedido |
+ |  .  | 3.Conferi se pagou. |
+. | 4.Se pagou, manda mensagem. 
    . | 5.Pergunta sobre customização. 
    . | 6.Manda para a customização. 
  7.Pega o produto customizado | .
