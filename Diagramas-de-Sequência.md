@@ -1,6 +1,11 @@
+
+
 ## Realizar Pedido
-> Nome: Thiago de Oliveira Aguirre
->  Tia: 32089589
+*  Nome: Thiago de Oliveira Aguirre
+*  Tia: 32089589
+
+
+
 
 ## Cliente que Realiza um Pedido
 * Nome: João Pedro de Paula Oliveira do Amaral 
