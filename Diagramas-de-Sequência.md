@@ -16,4 +16,4 @@
 
 ![Diagrama de Sequencia](https://cdn.discordapp.com/attachments/889935723371823195/910653419176476672/Untitled_Diagram.drawio_4.png)
 
-[https://cdn.discordapp.com/attachments/889935723371823195/910653419176476672/Untitled_Diagram.drawio_4.png](Diagrama de sequencia)
+[Diagrama de Sequencia](https://cdn.discordapp.com/attachments/889935723371823195/910653419176476672/Untitled_Diagram.drawio_4.png)
