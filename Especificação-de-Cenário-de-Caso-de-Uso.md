@@ -5,12 +5,12 @@
 
 ## Regras De Negócio
 
- Número | Regras de Negocio
-:------:| ----
-   R1   | Os produtos só serão enviados para as transportadoras mediante ao enfatuamento do pagamento feito pelo cliente e a validação feita pelo sistema.  
- R2     | Pedidos com pagamento não validado, não serão aceitos ou em caso de falta no estoque serão cancelados. E o cliente será informado pelo e-mail cadastrado no sistema.
- R3     | Para efetuar alguma compra terá que efetuar o cadastro no site.
- R4     | O fornecedor envia a customização  que é feitas por terceiros. E depois eles enviam para as transportadoras.
+ | Número | Regras de Negocio
+ |:-----------:| ----
+ |   R1   | Os produtos só serão enviados para as transportadoras mediante ao enfatuamento do pagamento feito pelo cliente e a validação feita pelo sistema.  | 
+ | R2     | Pedidos com pagamento não validado, não serão aceitos ou em caso de falta no estoque serão cancelados. E o cliente será informado pelo e-mail cadastrado no sistema.  |
+ | R3     | Para efetuar alguma compra terá que efetuar o cadastro no site. |
+ | R4     | O fornecedor envia a customização  que é feitas por terceiros. E depois eles enviam para as transportadoras. |
 
 
 ## Realizar Pedido
@@ -27,50 +27,35 @@
 ### Caso de Realizar pedido 
 > Visão do Cliente
  
- | Identificador | UC001| 
- :----: | :-------
- Nome | Realizar pedido
- Atores        | Cliente
- Sumário | Permitir que o cliente realize pedidos no sistema 
- Complexidade | Alta
- Regras do Negócio | R1, R2 e R3
- Pré-Condição | ter uma conta cadastrada no sistema e uma forma de pagamento 
- Pós-Condição |  Compra do produto registrada no sistema
+ | Identificador       | UC001| 
+ |:----:               | :-------
+ |Nome                 | Realizar pedido
+ |Atores               | Cliente
+ |Sumário              | Permitir que o cliente realize pedidos no sistema 
+ |Complexidade         | Alta
+ |Regras do Negócio    | R1, R2 e R3
+ |Pré-Condição         | ter uma conta cadastrada no sistema e uma forma de pagamento 
+ |Pós-Condição         |  Compra do produto registrada no sistema
  Pontos de Inclusão | Não há
  Pontos de exclusão | Não há
 
-
 ## Fluxo principal
 
- | Funções do Ator | Funções do Sistema |
- | :--------: | :----- |
- | 1.Cliente seleciona o produto que deseja comprar | 2.Registra no sistema as informações do pedido |
- |  .  | 3.Conferi se pagou. |
-. | 4.Se pagou, manda mensagem. 
-   . | 5.Pergunta sobre customização. 
-   . | 6.Manda para a customização. 
- 7.Pega o produto customizado | .
- 8.Manda para transportadora | . 
+![Fluxo principal](https://cdn.discordapp.com/attachments/907035663264792649/910324556248530984/unknown.png)
 
 ## Fluxo alternativo
 
-* Fluxo alternativo passo 3
+* Fluxo alternativo passo - 8 - Adicionar novos produtos para compra.
 
- Funções do Ator | Funções do Sistema
- :------- | :-------
- .  | 3.Confere se pagou 
- . | 4.Não pagou
- . | 5.Manda mensagem 
- 6.Avisa para o cliente que não pagou |
+![Fluxo Alternativo passo 8](https://cdn.discordapp.com/attachments/907035663264792649/910328013747523594/unknown.png)
 
-* Fluxo alternativo passo 6
+* Fluxo alternativo passo - 9 - Não encontra CEP.
 
- Funções do Ator | Funções do Sistema
- :------- | :-------
- .  | 6.Não manda para customização 
- 7.Pega e manda para transportadora | .
+![Fluxo alternativo passo 9](https://cdn.discordapp.com/attachments/907035663264792649/910329471519850557/unknown.png)
 
+* Fluxo alternativo passo - 15 - Não validou o pagamento
 
+![Fluxo Alternativo 15](https://cdn.discordapp.com/attachments/907035663264792649/910331156468236288/unknown.png)
 
 ## Cliente que Realiza um Pedido
 * Nome: João Pedro de Paula Oliveira do Amaral 
@@ -97,27 +82,38 @@
 
 ## Fluxo principal
  
-Ator | Site da Loja
- :--- | :----
- 1.clinte faz pedido |2.Verifica se tem estoque
- 3.Paga produto | 4.Confirma compra
- . | 5.Site envia o pedido
- 6.Recebe o produto |
+ |Ações do Ator                                        | Ações do Sistema
+ |:---                                                 | :----
+ |1.Cliente faz cadastro no site                       | 2.Sistema armazena cadastro feito pelo cliente. 
+ | | 
+ |3.Cliente Seleciona os produtos que deseja comprar.  | 4.Sistema adiciona os produtos selecionados ao carrinho de compras. 
+ |                                                     | 5.Sistema reserva no carrinho os produtos selecionados. |
+ |                                                     | 6.Sistema autentica e amontoa os dados do pedido. |
+ |                                                     | 7.Sistema exibe perguntando pela customização|
+ | |
+ |8.Cliente escolhe suas customizações                 |9. Sistema verifica o estoque de customização|
+ |                                                     |10. Sistema manda mensagem que tem no estoque.
+ |                                                     |11. Sistema pede confirmação de customização.
+ |                                                     |12. Sistema computa pedido customizado.
    
 
 
-## Fluxo alternativo
+## Fluxo alternativo_8_Pergunda pela customização
 
-* Fluxo alternativo passo 2
+* Fluxo alternativo passo 8
 
- Ator | Site da Loja
- :--- | :----
- . | 2.verifica se tem no estoque
- 3.paga | 3.Não tem no estoque
- .  | 4.Manda mensagem que não tem no estoque
- . | retorna o dinheiro
+ |Ações do Ator | Ações do Sistema|
+ |:--- | :----|
+ |8.Cliente escolhe suas customizações |9.Sistema informa que não tem customização para este produto.
+ | | 10.Sistema volta para o passo 6 
 
-# Rascunho do Fluxo
-![Rascunho do Fluxo](https://cdn.discordapp.com/attachments/784118540584222720/891756790134489138/Jao_proj.drawio.png)
+## Fluxo alternativo_9_Verifica estoque
 
-[Rascunho do fluxo](https://cdn.discordapp.com/attachments/784118540584222720/891756790134489138/Jao_proj.drawio.png)
+* Fluxo alternativo passo 9
+
+ |Ações do Ator | Ações do Sistema|
+ |:--- | :----|
+ | | 10.Sistema verifica se tem no estoque|
+ | | 11.Não tem no estoque|
+ | | 12.Sistema manda mensagem que não tem no estoque|
+ | | 13.Sistema retorna cliente para o passo 3|
