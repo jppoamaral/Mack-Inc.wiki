@@ -1,7 +1,8 @@
 ## Diagrama de Classe de Domínio
 
-![Diagrama](https://cdn.discordapp.com/attachments/784118540584222720/894343088938549338/unknown.png)
-[Diagrama de Classe de Domínio](https://cdn.discordapp.com/attachments/784118540584222720/894343088938549338/unknown.png)
+![Diagrama](https://cdn.discordapp.com/attachments/907035663264792649/912512448983072788/unknown.png)
+
+[Diagrama de Classe de Domínio](https://cdn.discordapp.com/attachments/907035663264792649/912512448983072788/unknown.png)
 
 ## Dicionário de dados 
 
