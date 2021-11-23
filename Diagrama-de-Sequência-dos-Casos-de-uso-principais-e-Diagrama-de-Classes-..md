@@ -9,6 +9,10 @@ Faz cadastro e Pagamento
 
 [Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/912519215150399498/unknown.png)
 ### Faz Pagamento
+![Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/912521605899497492/unknown.png)
+
+[Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/912521605899497492/unknown.png)
+
 
 * Joao Pedro de Paula Oliveira do Amaral 
 * 32049390 
