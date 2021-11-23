@@ -19,6 +19,10 @@ Faz cadastro e Pagamento
 
 ## Diagrama de Sequência dos Casos
 
+![Diagrama Sequencial dos casos](https://cdn.discordapp.com/attachments/784118540584222720/912535568011894784/unknown.png)
+
+[Diagrama sequencial dos casos](https://cdn.discordapp.com/attachments/784118540584222720/912535568011894784/unknown.png)
+
 ## Diagrama de Classes
 
 ### Faz Customização
