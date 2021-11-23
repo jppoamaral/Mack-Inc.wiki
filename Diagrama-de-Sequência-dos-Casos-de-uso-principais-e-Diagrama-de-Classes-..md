@@ -3,12 +3,13 @@
 Faz cadastro e Pagamento
 ## Diagrama de Sequência dos Casos
 ## Faz pedido
+![Diagrama de Sequência dos Casos](https://cdn.discordapp.com/attachments/907035663264792649/912543096162648074/unknown.png)
+
+[Diagrama de Sequência dos Casos](https://cdn.discordapp.com/attachments/907035663264792649/912543096162648074/unknown.png)
 
 ## Diagrama de Classes
 ## Faz pedido separado em cadastro e pagamento
-![Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/912543096162648074/unknown.png)
 
-[Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/912543096162648074/unknown.png)
 
 ### Faz Cadastro
 ![Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/912519215150399498/unknown.png)
