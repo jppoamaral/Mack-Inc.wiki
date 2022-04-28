@@ -69,15 +69,15 @@
  
  | Identificador | UC002| 
  :----: | :-------
- Nome | Realizar pedido
- Atores        | Cliente
- Sumário |  Faz o pedido, faz o pagamento e recebe o produto.
- Complexidade | Alta
- Regras do Negócio | R1, R2, R3 e R4.
- Pré-Condição | ter uma conta cadastrada no sistema e e querer uma customização
- Pós-Condição |  Receber o produto
- Pontos de Inclusão | Não há
- Pontos de exclusão | Não há
+ Nome                | Realiza pedido
+ Atores              | Usuário
+ Sumário             | Permite o usuário escolher o produto
+ Complexidade        | Alta
+ Regras do Negócio   | R1, R2, R3 e R4.
+ Pré-Condição        | ter uma conta cadastrada no sistema e e querer uma customização
+ Pós-Condição        |  Receber o produto
+ Pontos de Inclusão  | Não há
+ Pontos de exclusão  | Não há
 
 
 ## Fluxo principal
